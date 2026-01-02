@@ -1,5 +1,5 @@
 
-import { BrowserRouter, Route } from 'react-router-dom'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import './App.css'
 
 function App() {
@@ -8,7 +8,9 @@ function App() {
   return (
     <>
     <BrowserRouter>
-    <Route path='/' element={<div>Home</div>}/>
+    <Routes>
+    <Route path='/home' element={<div>Home</div>}/>
+    </Routes>
     </BrowserRouter>
     </>
    
